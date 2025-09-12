@@ -1,0 +1,5 @@
+ejercicio con git y githome
+
+primeros comandos
+git config - global user.name “droide jhensevericheca”
+git config _ global user.name “jhensevericheca@inemkennedy.edu.co”
